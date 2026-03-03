@@ -1,0 +1,15 @@
+# Rust
+/target/
+
+# Editor directories
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+
+# Logs
+*.log
